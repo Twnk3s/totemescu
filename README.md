@@ -21,7 +21,10 @@
 - **Gear plan.** What to look for on every slot, now and later, with a build grade from F to SSS+.
 - **Gems.** Press Ctrl+C on an Uncut Gem and it tells you what to cut.
 - **Any build.** It comes with a Warrior plan and can follow any `.build` file, for any class. It also links to guides for strong builds.
-- **Session timer.** Time in zone, time to next level, deaths and session length, in a small box over the game.
+- **Class road.** What to use at every level, from level 1 to the final build, for every class.
+- **Boss preparation.** What each campaign boss does, what to avoid, and whether your gear is ready.
+- **Beginner mode.** The next step through the campaign and endgame maps, including Atlas points.
+- **Journal.** Time in each act, where you died and how you leveled, ready to share as a picture.
 
 | Gear plan | Passives |
 | --- | --- |

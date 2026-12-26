@@ -19,7 +19,10 @@
 - **Planul de echipament.** Ce să cauți pentru fiecare loc, acum și mai târziu, cu o notă a build-ului de la F la SSS+.
 - **Nestemate.** Apasă Ctrl+C pe o nestemată neșlefuită și îți spune ce să faci din ea.
 - **Orice build.** Vine cu un plan de Warrior și poate urma orice fișier `.build`, la orice clasă. Are și linkuri la ghiduri pentru build-uri puternice.
-- **Contor de sesiune.** Timpul în zonă, timpul până la nivelul următor, morțile și durata sesiunii, într-o căsuță mică peste joc.
+- **Drumul clasei.** Ce folosești la fiecare nivel, de la 1 la build-ul final, pentru orice clasă.
+- **Pregătire de boss.** Ce face fiecare boss din campanie, ce eviți și dacă echipamentul tău e gata.
+- **Modul Începător.** Pasul următor prin campanie și prin hărțile din endgame, cu tot cu punctele de Atlas.
+- **Jurnal.** Timpul din fiecare act, unde ai murit și cum ai crescut în nivel, gata de trimis ca poză.
 
 ## Instalare
 
