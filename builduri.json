@@ -1,5 +1,5 @@
 {
- "verificat": "2026-12-25",
+ "verificat": "2026-12-26",
  "patch": "1.0.0",
  "joc": {
   "patch": "1.0.1",
@@ -12,178 +12,42 @@
    "https://metaroad.gg/poe2/meta/poe2-1-0-league-starter-tier-list"
   ],
   [
+   "Maxroll (Kami Labs)",
+   "2026-12-17",
+   "https://kami-labs.fr/en/path-of-exile-2/tier-list-de-poe2-1-0-croisee/"
+  ],
+  [
    "Maxroll (TierSpire)",
    "2026-12-13",
    "https://tierspire.com/path-of-exile-2/builds/"
+  ],
+  [
+   "ConquestCapped (poe.ninja)",
+   "2026-12-21",
+   "https://conquestcapped.com/guides/path-of-exile-2/meta-builds/"
   ]
  ],
  "b": [
-  {
-   "clasa": "Warrior",
-   "asc": "Warbringer",
-   "nume": "Shield Wall Warbringer",
-   "mr": "A",
-   "mx": "S",
-   "gr": 3,
-   "eq": 2,
-   "url": "https://metaroad.gg/poe2/build-guides/shield-wall-warbringer-build-guide",
-   "en": "Very hard to kill and needs no uniques. The guide starts at level 1 and changes skills around level 22.",
-   "ro": "Foarte greu de omorât și nu cere obiecte unice. Ghidul începe de la nivelul 1 și schimbă abilitățile pe la nivelul 22.",
-   "act": "2026-12-15"
-  },
-  {
-   "clasa": "Huntress",
-   "asc": "Spirit Walker",
-   "nume": "Minion Army Spirit Walker",
-   "mr": "A",
-   "mx": "S",
-   "gr": 3,
-   "eq": 3,
-   "url": "https://metaroad.gg/poe2/build-guides/minion-army-spirit-walker-build-guide",
-   "en": "Minions fight for you. Around level 22 you reset all your passives.",
-   "ro": "Creaturile tale luptă pentru tine. Pe la nivelul 22 resetezi toate pasivele.",
-   "act": "2026-12-15"
-  },
-  {
-   "clasa": "Huntress",
-   "asc": "Amazon",
-   "nume": "Lightning Spear Amazon",
-   "mr": "A",
-   "mx": "A",
-   "gr": 0,
-   "eq": 0,
-   "url": "https://maxroll.gg/poe2/build-guides/lightning-spear-amazon",
-   "en": "Throws lightning spears from a distance.",
-   "ro": "Aruncă sulițe cu fulgere de la distanță."
-  },
-  {
-   "clasa": "Ranger",
-   "asc": "Deadeye",
-   "nume": "Ice Shot Deadeye",
-   "mr": "S",
-   "mx": "A",
-   "gr": 0,
-   "eq": 0,
-   "url": "https://maxroll.gg/poe2/build-guides/ice-shot-deadeye-build-guide",
-   "en": "A bow build at the top of the rankings.",
-   "ro": "Build cu arc, în vârful clasamentelor."
-  },
-  {
-   "clasa": "Monk",
-   "asc": "Acolyte of Chayula",
-   "nume": "Poisonburst Arrow Acolyte of Chayula",
-   "mr": "S",
-   "mx": "A",
-   "gr": 4,
-   "eq": 3,
-   "url": "https://metaroad.gg/poe2/build-guides/poisonburst-arrow-acolyte-of-chayula-build-guide",
-   "en": "A Monk that plays with a bow and poison. Harder to play.",
-   "ro": "Un Monk care joacă cu arc și otravă. Mai greu de jucat.",
-   "act": "2026-12-15"
-  },
-  {
-   "clasa": "Monk",
-   "asc": "Martial Artist",
-   "nume": "Whirling Assault Martial Artist",
-   "mr": "A",
-   "mx": "A",
-   "gr": 4,
-   "eq": 4,
-   "url": "https://metaroad.gg/poe2/build-guides/whirling-assault-martial-artist-build-guide",
-   "en": "Fast close combat. Harder to play and needs better gear.",
-   "ro": "Luptă rapidă, de aproape. Mai greu de jucat și cere echipament mai bun.",
-   "act": "2026-12-15"
-  },
-  {
-   "clasa": "Witch",
-   "asc": "Infernalist",
-   "nume": "Minion Army Infernalist",
-   "mr": "S",
-   "mx": "A",
-   "gr": 3,
-   "eq": 2,
-   "url": "https://metaroad.gg/poe2/build-guides/minion-army-infernalist-build-guide",
-   "en": "Minions fight for you from the first zone. Not meant for Hardcore.",
-   "ro": "Creaturile tale luptă pentru tine din prima zonă. Nu e făcut pentru Hardcore.",
-   "act": "2026-12-15"
-  },
-  {
-   "clasa": "Witch",
-   "asc": "Lich",
-   "nume": "Essence Drain Contagion Lich",
-   "mr": "A",
-   "mx": "A",
-   "gr": 2,
-   "eq": 4,
-   "url": "https://metaroad.gg/poe2/build-guides/essence-drain-contagion-lich-build-guide",
-   "en": "Damage spreads by itself from monster to monster. Easy to play, but the gear costs more.",
-   "ro": "Daunele trec singure de la un monstru la altul. Ușor de jucat, dar echipamentul costă mai mult.",
-   "act": "2026-12-15"
-  },
-  {
-   "clasa": "Druid",
-   "asc": "Oracle",
-   "nume": "Plants Cast on Critical Oracle",
-   "mr": "A",
-   "mx": "A",
-   "gr": 2,
-   "eq": 3,
-   "url": "https://metaroad.gg/poe2/build-guides/plants-cast-on-critical-oracle-build-guide",
-   "en": "Same main skill from level 1, so there is little to change on the way.",
-   "ro": "Aceeași abilitate principală de la nivelul 1, deci ai puțin de schimbat pe drum.",
-   "act": "2026-12-15"
-  },
-  {
-   "clasa": "Mercenary",
-   "asc": "Gemling Legionnaire",
-   "nume": "Grenades Gemling Legionnaire",
-   "mr": "S",
-   "mx": "",
-   "gr": 2,
-   "eq": 1,
-   "url": "https://metaroad.gg/poe2/build-guides/grenades-gemling-legionnaire-build-guide",
-   "en": "Easy and cheap, but for after the campaign. Level up with Permafrost Bolts first.",
-   "ro": "Ușor și ieftin, dar pentru după campanie. Până atunci crești cu Permafrost Bolts.",
-   "act": "2026-12-15"
-  },
-  {
-   "clasa": "Duelist",
-   "asc": "Master at Arms",
-   "nume": "Charged Slash Master at Arms",
-   "mr": "S",
-   "mx": "",
-   "gr": 3,
-   "eq": 3,
-   "url": "https://metaroad.gg/poe2/build-guides/duelist-master-at-arms-leveling-guide-poe2-10",
-   "en": "The most played build right now, about one in five characters on the ladder. Moves to Cyclone later.",
-   "ro": "Cel mai jucat build acum, cam unul din cinci caractere din clasament. Mai târziu trece pe Cyclone.",
-   "act": "2026-12-15"
-  },
-  {
-   "clasa": "Shadow",
-   "asc": "Infiltrator",
-   "nume": "Trapper Infiltrator",
-   "mr": "S",
-   "mx": "",
-   "gr": 4,
-   "eq": 0,
-   "url": "https://metaroad.gg/poe2/build-guides/shadow-trapper-leveling-guide-infiltrator-poe2-10",
-   "en": "Kills with traps. Strong, but dies easily.",
-   "ro": "Omoară cu capcane. Puternic, dar moare ușor.",
-   "act": "2026-12-15"
-  },
-  {
-   "clasa": "Sorceress",
-   "asc": "Disciple of Varashta",
-   "nume": "Kelari Disciple of Varashta",
-   "mr": "B",
-   "mx": "A",
-   "gr": 4,
-   "eq": 3,
-   "url": "https://metaroad.gg/poe2/build-guides/kelari-disciple-of-varashta-build-guide",
-   "en": "Very hard to kill, but uses many buttons.",
-   "ro": "Foarte greu de omorât, dar folosește multe butoane.",
-   "act": "2026-12-15"
-  }
+  {"clasa": "Warrior", "asc": "Warbringer", "nume": "Shield Wall Warbringer", "mr": "A", "mx": "S", "gr": 3, "eq": 2, "url": "https://metaroad.gg/poe2/build-guides/shield-wall-warbringer-build-guide", "en": "Very hard to kill and needs no uniques. The guide starts at level 1 and changes skills around level 22.", "ro": "Foarte greu de omorât și nu cere obiecte unice. Ghidul începe de la nivelul 1 și schimbă abilitățile pe la nivelul 22.", "act": "2026-12-15"},
+  {"clasa": "Huntress", "asc": "Spirit Walker", "nume": "Minion Army Spirit Walker", "mr": "A", "mx": "S", "gr": 3, "eq": 3, "url": "https://metaroad.gg/poe2/build-guides/minion-army-spirit-walker-build-guide", "en": "Minions fight for you. Around level 22 you reset all your passives.", "ro": "Creaturile tale luptă pentru tine. Pe la nivelul 22 resetezi toate pasivele.", "act": "2026-12-15"},
+  {"clasa": "Huntress", "asc": "Amazon", "nume": "Lightning Spear Amazon", "mr": "A", "mx": "A", "gr": 0, "eq": 0, "url": "https://maxroll.gg/poe2/build-guides/lightning-spear-amazon", "en": "Throws lightning spears from a distance.", "ro": "Aruncă sulițe cu fulgere de la distanță."},
+  {"clasa": "Ranger", "asc": "Deadeye", "nume": "Ice Shot Deadeye", "mr": "S", "mx": "A", "gr": 0, "eq": 0, "url": "https://maxroll.gg/poe2/build-guides/ice-shot-deadeye-build-guide", "en": "A bow build at the top of the rankings.", "ro": "Build cu arc, în vârful clasamentelor.", "j": 4.4},
+  {"clasa": "Monk", "asc": "Acolyte of Chayula", "nume": "Poisonburst Arrow Acolyte of Chayula", "mr": "S", "mx": "A", "gr": 4, "eq": 3, "url": "https://metaroad.gg/poe2/build-guides/poisonburst-arrow-acolyte-of-chayula-build-guide", "en": "A Monk that plays with a bow and poison. Harder to play.", "ro": "Un Monk care joacă cu arc și otravă. Mai greu de jucat.", "act": "2026-12-15"},
+  {"clasa": "Monk", "asc": "Martial Artist", "nume": "Whirling Assault Martial Artist", "mr": "A", "mx": "A", "gr": 4, "eq": 4, "url": "https://metaroad.gg/poe2/build-guides/whirling-assault-martial-artist-build-guide", "en": "Fast close combat. Harder to play and needs better gear.", "ro": "Luptă rapidă, de aproape. Mai greu de jucat și cere echipament mai bun.", "act": "2026-12-15"},
+  {"clasa": "Witch", "asc": "Infernalist", "nume": "Minion Army Infernalist", "mr": "S", "mx": "A", "gr": 3, "eq": 2, "url": "https://metaroad.gg/poe2/build-guides/minion-army-infernalist-build-guide", "en": "Minions fight for you from the first zone. Not meant for Hardcore.", "ro": "Creaturile tale luptă pentru tine din prima zonă. Nu e făcut pentru Hardcore.", "act": "2026-12-15", "j": 2.3},
+  {"clasa": "Witch", "asc": "Lich", "nume": "Essence Drain Contagion Lich", "mr": "A", "mx": "A", "gr": 2, "eq": 4, "url": "https://metaroad.gg/poe2/build-guides/essence-drain-contagion-lich-build-guide", "en": "Damage spreads by itself from monster to monster. Easy to play, but the gear costs more.", "ro": "Daunele trec singure de la un monstru la altul. Ușor de jucat, dar echipamentul costă mai mult.", "act": "2026-12-15", "j": 1},
+  {"clasa": "Druid", "asc": "Oracle", "nume": "Plants Cast on Critical Oracle", "mr": "A", "mx": "A", "gr": 2, "eq": 3, "url": "https://metaroad.gg/poe2/build-guides/plants-cast-on-critical-oracle-build-guide", "en": "Played from range, with plants over a big area and almost one button. More than half of all Oracles play plants. Long fights drain your mana, and how sturdy you are depends on gear.", "ro": "Se joacă de la distanță, cu plante pe o zonă mare și aproape cu un singur buton. Mai mult de jumătate din Oracle joacă plante. Luptele lungi îți golesc mana, iar rezistența depinde de echipament.", "act": "2026-12-15"},
+  {"clasa": "Mercenary", "asc": "Gemling Legionnaire", "nume": "Grenades Gemling Legionnaire", "mr": "S", "mx": "", "gr": 2, "eq": 1, "url": "https://metaroad.gg/poe2/build-guides/grenades-gemling-legionnaire-build-guide", "en": "Oil Grenade and Incendiary Shot. Easy and cheap, but for after the campaign. Level up with Permafrost Bolts first.", "ro": "Oil Grenade și Incendiary Shot. Ușor și ieftin, dar pentru după campanie. Până atunci crești cu Permafrost Bolts.", "act": "2026-12-15", "j": 4.7},
+  {"clasa": "Duelist", "asc": "Master at Arms", "nume": "Charged Slash Master at Arms", "mr": "S", "mx": "", "gr": 3, "eq": 3, "url": "https://metaroad.gg/poe2/build-guides/duelist-master-at-arms-leveling-guide-poe2-10", "en": "A road from level 1 on the class most people play now. Moves to Cyclone later.", "ro": "Drum de la nivelul 1, pe clasa cea mai jucată acum. Mai târziu trece pe Cyclone.", "act": "2026-12-15"},
+  {"clasa": "Shadow", "asc": "Infiltrator", "nume": "Trapper Infiltrator", "mr": "S", "mx": "A", "gr": 4, "eq": 0, "url": "https://metaroad.gg/poe2/build-guides/shadow-trapper-leveling-guide-infiltrator-poe2-10", "en": "Kills with traps. Strong, but dies easily.", "ro": "Omoară cu capcane. Puternic, dar moare ușor.", "act": "2026-12-15"},
+  {"clasa": "Sorceress", "asc": "Disciple of Varashta", "nume": "Kelari Disciple of Varashta", "mr": "B", "mx": "A", "gr": 4, "eq": 3, "url": "https://metaroad.gg/poe2/build-guides/kelari-disciple-of-varashta-build-guide", "en": "Very hard to kill, but uses many buttons.", "ro": "Foarte greu de omorât, dar folosește multe butoane.", "act": "2026-12-15"},
+  {"clasa": "Warrior", "asc": "Titan", "nume": "Sunder Titan", "mr": "", "mx": "", "gr": 0, "eq": 0, "url": "https://mobalytics.gg/poe-2/profile/imexile/builds/1-0-sunder-titan-campaign", "en": "Mostly one button, with a big area. Needs no uniques. Slow at the start and slow on your feet.", "ro": "Aproape un singur buton, cu zonă mare. Nu cere obiecte unice. Începe încet și te miști încet.", "act": "2026-12-19", "j": 3.2},
+  {"clasa": "Duelist", "asc": "Master at Arms", "nume": "Eviscerate Master at Arms", "mr": "", "mx": "A", "gr": 0, "eq": 0, "url": "https://mobalytics.gg/poe-2/profile/raxxanterax/builds/raxx-s-1-0-eviscerate-master-at-arms-leveling-guide", "en": "The most played build right now. Fast, up close, and strong on bosses. The guide starts in Act 1. Its author expects a nerf.", "ro": "Cel mai jucat build acum. Rapid, de aproape și puternic la boși. Ghidul începe din Actul 1. Autorul lui se așteaptă să fie slăbit.", "act": "2026-12-26", "j": 19},
+  {"clasa": "Ranger", "asc": "Pathfinder", "nume": "Poisonburst Arrow Pathfinder", "mr": "", "mx": "A", "gr": 0, "eq": 0, "url": "https://maxroll.gg/poe2/build-guides/poisonburst-arrow-pathfinder", "en": "Bow and poison, almost one button in maps. You move fast, but you die easily.", "ro": "Arc și otravă, aproape un singur buton în hărți. Te miști repede, dar mori ușor."},
+  {"clasa": "Monk", "asc": "Acolyte of Chayula", "nume": "Whirling Blades Acolyte of Chayula", "mr": "", "mx": "", "gr": 0, "eq": 0, "url": "https://mobalytics.gg/poe-2/builds/acolyte-of-decay-whirling-blades", "en": "The most played Monk build. Only for the endgame: the guide has no road from level 1 and uses expensive uniques.", "ro": "Cel mai jucat build de Monk. Doar pentru endgame: ghidul nu are drum de la nivelul 1 și folosește obiecte unice scumpe.", "act": "2026-12-17", "j": 6.5},
+  {"clasa": "Mercenary", "asc": "Witchhunter", "nume": "Permafrost Bolt Witchhunter", "mr": "", "mx": "S", "gr": 0, "eq": 0, "url": "https://maxroll.gg/poe2/build-guides/permafrost-bolt-witchhunter-build-guide", "en": "Frost: freeze a pack, then shatter it. Works from level 1 with no uniques. You shoot from fairly close, and Metaroad gives it only a C.", "ro": "Frost: îngheți grupul, apoi îl spargi. Merge de la nivelul 1, fără obiecte unice. Tragi cam de aproape, iar Metaroad îi dă doar C."},
+  {"clasa": "Shadow", "asc": "Assassin", "nume": "Eclipse Assassin", "mr": "A", "mx": "B", "gr": 0, "eq": 0, "url": "https://mobalytics.gg/poe-2/builds/lazy-exile-shadow-eclipse-assassin-league-starter", "en": "Daggers, up close. Fast and very mobile, but you have to stay active all the time.", "ro": "Pumnale, de aproape. Rapid și foarte mobil, dar trebuie să fii mereu activ.", "act": "2026-12-19"},
+  {"clasa": "Shadow", "asc": "Infiltrator", "nume": "Gas Arrow Infiltrator", "mr": "", "mx": "", "gr": 0, "eq": 0, "url": "https://mobalytics.gg/poe-2/builds/gas-arrow-shadow", "en": "The most played Shadow build. For the endgame: it starts around level 76 and must have the unique The Flame of Hope.", "ro": "Cel mai jucat build de Shadow. Pentru endgame: începe pe la nivelul 76 și trebuie neapărat să ai unicul The Flame of Hope.", "act": "2026-12-23", "j": 5.4},
+  {"clasa": "Sorceress", "asc": "Stormweaver", "nume": "Spark Comet Stormweaver", "mr": "B", "mx": "", "gr": 0, "eq": 0, "url": "https://mobalytics.gg/poe-2/builds/spark-comet-stormweaver-endgame-guide", "en": "Clears from off the screen, and the comets come on their own. Not for the start of the game, and the upgrades are expensive.", "ro": "Curăță din afara ecranului, iar cometele vin singure. Nu e pentru începutul jocului, iar îmbunătățirile sunt scumpe.", "act": "2026-12-24"}
  ]
 }
