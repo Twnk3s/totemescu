@@ -31,7 +31,7 @@
 </p>
 
 <p align="center">
-<a href="images/en/gems.jpg"><img src="images/en/c-gems.svg" width="49%" alt="Gems: Copy an Uncut Gem and it tells you what to cut, and which support goes in which skill."></a>
+<a href="images/en/gems.jpg"><img src="images/en/c-gems.svg" width="49%" alt="Skills: Copy an Uncut Gem and it tells you what to cut, and which support goes in which skill."></a>
 <a href="images/en/road.jpg"><img src="images/en/c-road.svg" width="49%" alt="Class road: What to use at every level, from level 1 to the final build, taken from published guides."></a>
 </p>
 
