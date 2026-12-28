@@ -31,7 +31,7 @@
 </p>
 
 <p align="center">
-<a href="images/ro/gems.jpg"><img src="images/ro/c-gems.svg" width="49%" alt="Nestemate: Copiezi o nestemată neșlefuită și îți spune ce faci din ea și ce suport merge la fiecare abilitate."></a>
+<a href="images/ro/gems.jpg"><img src="images/ro/c-gems.svg" width="49%" alt="Abilități: Copiezi o nestemată neșlefuită și îți spune ce faci din ea și ce suport merge la fiecare abilitate."></a>
 <a href="images/ro/road.jpg"><img src="images/ro/c-road.svg" width="49%" alt="Drumul clasei: Ce folosești la fiecare nivel, de la 1 până la build-ul final, după ghiduri publicate."></a>
 </p>
 
